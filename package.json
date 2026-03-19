@@ -1,0 +1,38 @@
+{
+  "name": "@kratos/chat",
+  "version": "0.1.0",
+  "description": "World-class chat UI components for React Native — WhatsApp/Telegram quality messaging experience. Generic, themeable, backend-agnostic.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "lint": "eslint src/ --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --passWithNoTests"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.1.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.73.0"
+  },
+  "files": [
+    "src/"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harsh725/Kratos-Chat-Application.git"
+  },
+  "keywords": [
+    "react-native",
+    "chat",
+    "messaging",
+    "whatsapp",
+    "expo",
+    "ui-components"
+  ]
+}
